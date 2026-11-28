@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|c:\\users\\marina\\desktop\\nova pasta\\mauiapphotel2\\mauiapphotel2\\views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|solutionrelative:mauiapphotel2\\views\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|c:\\users\\marina\\desktop\\nova pasta\\mauiapphotel2\\mauiapphotel2\\views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|solutionrelative:mauiapphotel2\\views\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|c:\\users\\marina\\desktop\\nova pasta\\mauiapphotel2\\mauiapphotel2\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|solutionrelative:mauiapphotel2\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|c:\\users\\marina\\desktop\\nova pasta\\mauiapphotel2\\mauiapphotel2\\models\\quarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|solutionrelative:mauiapphotel2\\models\\quarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|c:\\users\\marina\\desktop\\nova pasta\\mauiapphotel2\\mauiapphotel2\\models\\hospedagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3932D1-B8C8-7993-AEFA-8FED3F510F12}|MauiAppHotel2\\MauiAppHotel2.csproj|solutionrelative:mauiapphotel2\\models\\hospedagem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Views\\Login.xaml",
+              "RelativeDocumentMoniker": "MauiAppHotel2\\Views\\Login.xaml",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Views\\Login.xaml",
+              "RelativeToolTip": "MauiAppHotel2\\Views\\Login.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-02T15:29:16.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Views\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppHotel2\\Views\\Login.xaml.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Views\\Login.xaml.cs",
+              "RelativeToolTip": "MauiAppHotel2\\Views\\Login.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T15:29:05.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Usuarios.cs",
+              "RelativeDocumentMoniker": "MauiAppHotel2\\Models\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Usuarios.cs",
+              "RelativeToolTip": "MauiAppHotel2\\Models\\Usuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T15:27:39.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Quarto.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Quarto.cs",
+              "RelativeDocumentMoniker": "MauiAppHotel2\\Models\\Quarto.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Quarto.cs",
+              "RelativeToolTip": "MauiAppHotel2\\Models\\Quarto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T15:27:38.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hospedagem.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Hospedagem.cs",
+              "RelativeDocumentMoniker": "MauiAppHotel2\\Models\\Hospedagem.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\Nova pasta\\MauiAppHotel2\\MauiAppHotel2\\Models\\Hospedagem.cs",
+              "RelativeToolTip": "MauiAppHotel2\\Models\\Hospedagem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T15:27:31.07Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

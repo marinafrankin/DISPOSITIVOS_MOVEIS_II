@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiappjogodavelha\\mauiappjogodavelha\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\resources\\styles\\colors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiappjogodavelha\\mauiappjogodavelha\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiappjogodavelha\\mauiappjogodavelha\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiappjogodavelha\\mauiappjogodavelha\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8CFF5376-66E0-F327-16B5-827B6C063FD6}|MauiAppJogoDaVelha\\MauiAppJogoDaVelha.csproj|solutionrelative:mauiappjogodavelha\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Colors.xaml",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\Resources\\Styles\\Colors.xaml",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\Resources\\Styles\\Colors.xaml",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\Resources\\Styles\\Colors.xaml",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\Resources\\Styles\\Colors.xaml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwBcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-24T14:20:12.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\AppShell.xaml",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\AppShell.xaml",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-17T13:44:06.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-17T13:14:13.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppJogoDaVelha\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppJogoDaVelha\\MauiAppJogoDaVelha\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppJogoDaVelha\\MainPage.xaml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-08-17T13:12:19.809Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

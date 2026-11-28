@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiapptempoagora\\mauiapptempoagora\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\services\\dataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiapptempoagora\\mauiapptempoagora\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiapptempoagora\\mauiapptempoagora\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\platforms\\windows\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiapptempoagora\\mauiapptempoagora\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|c:\\users\\marina\\desktop\\fatec\\dispositivos moveis ii - prof tiago\\mauiapptempoagora\\mauiapptempoagora\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ED77119C-7567-0317-1D67-C5B3ECF04CC4}|MauiAppTempoAgora\\MauiAppTempoAgora.csproj|solutionrelative:mauiapptempoagora\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\Platforms\\Windows\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T13:58:26.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T13:50:25.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\App.xaml.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T13:38:01.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataService.cs",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\Services\\DataService.cs",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\Services\\DataService.cs",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\Services\\DataService.cs",
+              "RelativeToolTip": "MauiAppTempoAgora\\Services\\DataService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-26T13:18:13.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MauiAppTempoAgora\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Marina\\Desktop\\FATEC\\DISPOSITIVOS MOVEIS II - Prof Tiago\\MauiAppTempoAgora\\MauiAppTempoAgora\\MainPage.xaml",
+              "RelativeToolTip": "MauiAppTempoAgora\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-26T13:38:17.4Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
